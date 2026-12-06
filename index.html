@@ -734,6 +734,65 @@
     h1.title { font-size: clamp(23px, 7vw, 30px); }
     .section-title { font-size: clamp(21px, 6vw, 26px); }
   }
+
+  /* ───────── PÁGINAS CLARAS COMO EN LOS INFORMES: portada azul marino, interior blanco ───────── */
+  :root {
+    --navy: #0C101C;
+    --bg: #FFFFFF;
+    --bg-elev: #FBF8F2;
+    --bg-card: #FBF8F2;
+    --line: #E4DDCC;
+    --line-soft: #EDE7DA;
+    --gold: #C9961F;
+    --gold-soft: #C9961F;
+    --gold-deep: #D8C49A;
+    --text: #0C101C;
+    --text-muted: #4A4F5C;
+    --text-dim: #8A8F9C;
+  }
+  html, body { background: #FFFFFF; }
+  body::before, body::after { display: none; }
+  .nav { background: rgba(12, 16, 28, 0.96); border-bottom: none; }
+  .nav-links { color: #BDB49F; }
+  .nav-links a:hover { color: #E0B84A; }
+  .hero { max-width: none; background: var(--navy); color: #F5EFE0; padding: 56px 24px 84px; }
+  .hero > * { max-width: 1100px; margin-left: auto; margin-right: auto; }
+  .hero-banner { max-width: 880px; }
+  .hero .lead { max-width: 640px; }
+  .hero .eyebrow { color: #E0B84A; }
+  .hero .eyebrow .rule { background: #E0B84A; }
+  .hero h1.title { color: #F5EFE0; }
+  .hero h1.title .accent { color: #E0B84A; }
+  .hero .ornament .line { background: rgba(224, 184, 74, 0.55); }
+  .hero .ornament .slashes { color: #E0B84A; }
+  .hero .lead { color: #E8DFC8; }
+  .hero .meta-row { color: #A8A08C; }
+  .hero .meta-row strong { color: #E0B84A; }
+  .hero .btn { color: #E0B84A; border-color: #E0B84A; }
+  .hero .btn:hover { background: rgba(224, 184, 74, 0.1); }
+  .hero .btn.primary { color: #0C101C; border-color: #C9961F; }
+  .hero .btn.primary:hover { background: transparent; color: #E0B84A; }
+  .hero + .divider { display: none; }
+  .section-title .it { color: var(--gold); }
+  .question { border-bottom-color: var(--line); }
+  .module { background: #FFFFFF; }
+  .module:hover { background: var(--bg-elev); }
+  .modules { background: var(--line); border-color: var(--line); }
+  .step { background: var(--bg-elev); border-top: 3px solid var(--gold); }
+  .step-num { background: transparent; border: none; padding: 0; position: static; display: block; margin-bottom: 8px; color: var(--gold); }
+  .download-card { background: var(--bg-elev); border-color: var(--line); }
+  .download-card .corner { border-color: var(--gold); }
+  .btn.primary { color: #0C101C; }
+  .btn.primary:hover { color: var(--gold); border-color: var(--gold); }
+  .btn { color: var(--gold); border-color: var(--gold); }
+  .notes { background: var(--bg-elev); border-color: var(--line); border-left: 3px solid var(--gold); }
+  .notes h3 { color: var(--navy); }
+  .channel { color: var(--navy); border-color: var(--line); background: #FFFFFF; }
+  .channel:hover { border-color: var(--gold); color: var(--gold); }
+  .channel.support { border-color: var(--gold); color: var(--gold); }
+  footer { background: var(--navy); color: #A8A08C; border-top: 3px solid var(--gold); }
+  footer .footer-brand { color: #E0B84A; }
+  footer a { color: #E0B84A; border-bottom-color: rgba(224, 184, 74, 0.4); }
 </style>
 </head>
 <body>
@@ -754,7 +813,7 @@
 <main>
 <section class="hero">
   <div class="hero-banner">
-    <img src="./banner.jpg" alt="El rincón de Moclano · Inversión con sentido común">
+    <img src="./banner.jpg?v=2026-12" alt="El rincón de Moclano · Inversión con sentido común">
   </div>
 
   <div class="eyebrow">
@@ -805,7 +864,7 @@
 <section id="contenido" class="narrow">
   <div class="section-head">
     <span class="section-eyebrow">Filosofía del análisis</span>
-    <h2 class="section-title">Ocho preguntas<br>que <span class="it">toda cartera</span> debe responder</h2>
+    <h2 class="section-title">Ocho preguntas<br>para <span class="it">toda cartera</span></h2>
     <p class="section-sub">
       Una cartera de fondos no es una colección de productos: es un sistema con propiedades emergentes.
       El error más común es evaluar cada fondo de forma aislada, sin saber para qué está ni cómo interactúa con los demás. Por eso el método empieza por el inversor.
