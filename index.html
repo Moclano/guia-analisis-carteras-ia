@@ -15,7 +15,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
 
 <style>
   :root {
@@ -38,7 +38,7 @@
 
   html {
     scroll-behavior: smooth;
-    background: #0e101c;
+    background: #0C101C;
   }
 
   /* Compensar la altura de la nav sticky en los anchor links */
@@ -69,8 +69,8 @@
     position: fixed;
     inset: 0;
     background-image:
-      linear-gradient(to right, rgba(237, 208, 102, 0.025) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(237, 208, 102, 0.025) 1px, transparent 1px);
+      linear-gradient(to right, rgba(201, 150, 31, 0.025) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(201, 150, 31, 0.025) 1px, transparent 1px);
     background-size: 28px 28px;
     pointer-events: none;
     z-index: 0;
@@ -85,7 +85,7 @@
     transform: translateX(-50%);
     width: 800px;
     height: 400px;
-    background: radial-gradient(ellipse at center, rgba(237, 208, 102, 0.08) 0%, transparent 60%);
+    background: radial-gradient(ellipse at center, rgba(201, 150, 31, 0.08) 0%, transparent 60%);
     pointer-events: none;
     z-index: 0;
   }
@@ -100,7 +100,7 @@
     width: 100%;
     padding: 14px 0;
     border-bottom: 1px solid var(--line-soft);
-    background: rgba(14, 16, 28, 0.92);
+    background: rgba(12, 16, 28, 0.92);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
     position: sticky;
@@ -440,7 +440,7 @@
     border: 1px solid var(--line);
     padding: 22px 22px;
     position: relative;
-    background: rgba(20, 24, 40, 0.4);
+    background: rgba(18, 23, 38, 0.4);
   }
   .step-num {
     position: absolute;
@@ -473,7 +473,7 @@
     border-top: 1px solid var(--line);
     border-bottom: 1px solid var(--line);
     text-align: center;
-    background: linear-gradient(180deg, rgba(237, 208, 102, 0.02), transparent 60%);
+    background: linear-gradient(180deg, rgba(201, 150, 31, 0.02), transparent 60%);
   }
   .download-card {
     border: 1px solid var(--gold-deep);
@@ -557,7 +557,7 @@
   .channel.support:hover {
     border-color: var(--gold);
     color: var(--gold);
-    background: rgba(237, 208, 102, 0.05);
+    background: rgba(201, 150, 31, 0.05);
   }
 
   /* ───────── FOOTER ───────── */
@@ -687,6 +687,53 @@
     .download-card { padding: 30px 18px; }
     .notes { padding: 22px 16px; }
   }
+
+  /* ───────── IDENTIDAD DE MARCA ACTUAL (Syne + DM Sans · azul marino y oro) ───────── */
+  :root {
+    --bg: #0C101C;
+    --bg-elev: #121726;
+    --bg-card: #161C2E;
+    --line: #262E44;
+    --line-soft: #1B2236;
+    --gold: #E0B84A;
+    --gold-soft: #C9961F;
+    --gold-deep: #6B5418;
+    --text: #F5EFE0;
+    --text-muted: #B3AB96;
+    --text-dim: #77725F;
+    --serif: 'Syne', 'DM Sans', sans-serif;
+    --sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  body { font-weight: 400; }
+  .nav { box-shadow: inset 0 3px 0 #C9961F; }
+  h1.title { font-weight: 800; line-height: 1.06; letter-spacing: -0.01em; }
+  h1.title .accent { font-style: normal; color: var(--gold); }
+  .ornament .slashes { font-style: normal; font-weight: 700; color: var(--gold-soft); }
+  .lead, .section-sub { font-family: var(--sans); font-style: normal; font-weight: 400; color: var(--text-muted); }
+  .lead { line-height: 1.6; }
+  .section-title { font-weight: 800; line-height: 1.15; letter-spacing: -0.005em; font-size: clamp(25px, 3.3vw, 36px); }
+  .section-title .it { font-style: normal; color: var(--gold); }
+  .section-eyebrow, .eyebrow, .module-bloc { color: var(--gold-soft); }
+  .question::before { font-style: normal; font-weight: 800; color: var(--gold-soft); }
+  .question p { font-family: var(--sans); font-size: 17.5px; font-weight: 400; }
+  .module-num, .step-num { font-family: var(--sans); font-style: normal; font-weight: 700; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; }
+  .module-title, .step-title { font-weight: 700; letter-spacing: -0.005em; }
+  .module-title { font-size: 17.5px; }
+  .step-title { font-size: 16px; }
+  .module { border-top: 3px solid transparent; }
+  .module:hover { border-top-color: var(--gold-soft); }
+  .notes h3 { font-style: normal; font-weight: 700; font-size: 16px; }
+  footer .footer-brand { font-style: normal; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; font-size: 14px; }
+  .btn { font-family: var(--sans); font-weight: 700; }
+  .btn.primary { background: linear-gradient(90deg, #C9961F, #E0B84A); border-color: #C9961F; color: #0C101C; }
+  .btn.primary:hover { background: transparent; color: var(--gold); }
+  @media (max-width: 720px) {
+    .question p { font-size: 15.5px; }
+    .module-title { font-size: 16.5px; }
+    footer .footer-brand { font-size: 13px; }
+    h1.title { font-size: clamp(23px, 7vw, 30px); }
+    .section-title { font-size: clamp(21px, 6vw, 26px); }
+  }
 </style>
 </head>
 <body>
@@ -758,7 +805,7 @@
 <section id="contenido" class="narrow">
   <div class="section-head">
     <span class="section-eyebrow">Filosofía del análisis</span>
-    <h2 class="section-title">Ocho preguntas que <span class="it">una cartera</span> debe poder responder</h2>
+    <h2 class="section-title">Ocho preguntas<br>que <span class="it">toda cartera</span> debe responder</h2>
     <p class="section-sub">
       Una cartera de fondos no es una colección de productos: es un sistema con propiedades emergentes.
       El error más común es evaluar cada fondo de forma aislada, sin saber para qué está ni cómo interactúa con los demás. Por eso el método empieza por el inversor.
@@ -783,7 +830,7 @@
 <section id="modulos">
   <div class="section-head">
     <span class="section-eyebrow">Arquitectura del método</span>
-    <h2 class="section-title">Doce módulos, <span class="it">del inversor a sus metas</span></h2>
+    <h2 class="section-title">Doce módulos,<br><span class="it">del inversor a sus metas</span></h2>
     <p class="section-sub">
       Cada módulo combina un fundamento, criterios de evaluación, errores habituales y un prompt afinado
       listo para usar con un modelo de lenguaje. Las cifras se calculan con código, nunca de cabeza.
@@ -944,7 +991,7 @@
     <span class="corner br"></span>
 
     <span class="section-eyebrow">Descarga gratuita</span>
-    <h2 class="section-title" style="margin-bottom: 16px;">La guía completa, en <span class="it">PDF</span></h2>
+    <h2 class="section-title" style="margin-bottom: 16px;">La guía completa,<br><span class="it">en PDF</span></h2>
     <p class="section-sub" style="margin-bottom: 36px;">
       Edición 2026 · Distribución libre con atribución no comercial.
     </p>
