@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Análisis de Carteras de Fondos con Inteligencia Artificial · El rincón de Moclano</title>
-<meta name="description" content="Guía profesional gratuita para diagnosticar la estructura, el riesgo y la coherencia de una cartera de fondos con apoyo de modelos de lenguaje. Método modular y reproducible en 10 módulos y 18 capítulos.">
+<meta name="description" content="Guía profesional gratuita para diagnosticar una cartera de fondos con apoyo de modelos de lenguaje: del perfil del inversor a la probabilidad de cumplir sus metas. Método modular y reproducible en 12 módulos, con prompts listos para usar.">
 
 <!-- Open Graph / redes sociales -->
 <meta property="og:type" content="article">
@@ -380,10 +380,10 @@
   }
 
   /* ───────── 10 MÓDULOS GRID ───────── */
-  /* 10 módulos = 5×2 en desktop, 2×5 en tablet, 1×10 en móvil */
+  /* 12 módulos = 4×3 en desktop, 2×6 en tablet, 1×12 en móvil */
   .modules {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 1px;
     background: var(--line-soft);
     border: 1px solid var(--line-soft);
@@ -734,9 +734,9 @@
   </p>
 
   <div class="meta-row">
-    <span><strong>34</strong> páginas</span>
-    <span><strong>10</strong> módulos</span>
-    <span><strong>10</strong> prompts afinados</span>
+    <span><strong>38</strong> páginas</span>
+    <span><strong>12</strong> módulos</span>
+    <span><strong>15</strong> prompts afinados</span>
     <span><strong>PDF</strong> · A4</span>
   </div>
 
@@ -758,21 +758,22 @@
 <section id="contenido" class="narrow">
   <div class="section-head">
     <span class="section-eyebrow">Filosofía del análisis</span>
-    <h2 class="section-title">Siete preguntas que <span class="it">una cartera</span> debe poder responder</h2>
+    <h2 class="section-title">Ocho preguntas que <span class="it">una cartera</span> debe poder responder</h2>
     <p class="section-sub">
       Una cartera de fondos no es una colección de productos: es un sistema con propiedades emergentes.
-      El error más común es evaluar cada fondo de forma aislada sin comprender cómo interactúan entre sí.
+      El error más común es evaluar cada fondo de forma aislada, sin saber para qué está ni cómo interactúa con los demás. Por eso el método empieza por el inversor.
     </p>
   </div>
 
   <div class="questions">
-    <div class="question"><p>¿Qué riesgo real estoy asumiendo, más allá de la volatilidad declarada?</p></div>
-    <div class="question"><p>¿La cartera está realmente diversificada o solo parece diversificada?</p></div>
-    <div class="question"><p>¿Mis fondos se solapan en posiciones, sectores o factores?</p></div>
-    <div class="question"><p>¿La rentabilidad obtenida es proporcional al riesgo asumido?</p></div>
-    <div class="question"><p>¿Cómo se comportará la cartera en escenarios adversos?</p></div>
-    <div class="question"><p>¿Mi asignación está alineada con mis objetivos y horizonte temporal?</p></div>
-    <div class="question"><p>¿Hay redundancias, huecos o sesgos no intencionados?</p></div>
+    <div class="question"><p>¿Para qué existe esta cartera y qué rentabilidad necesitan realmente sus metas?</p></div>
+    <div class="question"><p>¿El riesgo que asume encaja con la capacidad, la tolerancia y la necesidad de quien la tiene?</p></div>
+    <div class="question"><p>¿Cada fondo es lo que su dueño cree que es y cumple la función que se le atribuye?</p></div>
+    <div class="question"><p>¿Está realmente diversificada o solo lo parece?</p></div>
+    <div class="question"><p>¿De dónde viene el riesgo, aunque la pieza que lo genera pese poco?</p></div>
+    <div class="question"><p>¿La rentabilidad obtenida, neta de costes, compensa el riesgo asumido?</p></div>
+    <div class="question"><p>¿Cómo se comportará cuando cambie el entorno: crisis, inflación, recesión o subidas de tipos?</p></div>
+    <div class="question"><p>¿Qué probabilidad tiene de cumplir sus metas, y con qué supuestos?</p></div>
   </div>
 </section>
 
@@ -781,83 +782,97 @@
 <!-- ═══════════ MÓDULOS ═══════════ -->
 <section id="modulos">
   <div class="section-head">
-    <span class="section-eyebrow">Arquitectura del informe</span>
-    <h2 class="section-title">Diez módulos, <span class="it">de lo macro a lo prospectivo</span></h2>
+    <span class="section-eyebrow">Arquitectura del método</span>
+    <h2 class="section-title">Doce módulos, <span class="it">del inversor a sus metas</span></h2>
     <p class="section-sub">
-      Cada módulo combina un fundamento teórico, criterios de evaluación y un prompt afinado
-      listo para usar con un modelo de lenguaje.
+      Cada módulo combina un fundamento, criterios de evaluación, errores habituales y un prompt afinado
+      listo para usar con un modelo de lenguaje. Las cifras se calculan con código, nunca de cabeza.
     </p>
   </div>
 
   <div class="modules">
     <div class="module">
-      <div class="module-bloc">I · Estructura</div>
+      <div class="module-bloc">I · El inversor</div>
       <div class="module-num">Módulo 01</div>
-      <div class="module-title">Asset Allocation</div>
-      <p class="module-desc">Distribución por clase de activo, divisa y liquidez efectiva. La decisión que explica el 80–90% de la variabilidad.</p>
+      <div class="module-title">Perfil y rentabilidad requerida</div>
+      <p class="module-desc">Cinco dimensiones del perfil, capacidad, tolerancia y necesidad, capital humano y rentabilidad que exige cada meta.</p>
     </div>
 
     <div class="module">
-      <div class="module-bloc">I · Estructura</div>
+      <div class="module-bloc">I · El inversor</div>
       <div class="module-num">Módulo 02</div>
-      <div class="module-title">Distribución regional</div>
-      <p class="module-desc">Concentración geográfica, exposición económica real y riesgo divisa frente a la divisa de referencia.</p>
+      <div class="module-title">Situación patrimonial</div>
+      <p class="module-desc">Patrimonio completo, bolsas por meta, fondo de emergencia y liquidez para las metas con fecha.</p>
     </div>
 
     <div class="module">
-      <div class="module-bloc">I · Estructura</div>
+      <div class="module-bloc">II · La cartera por dentro</div>
       <div class="module-num">Módulo 03</div>
-      <div class="module-title">Distribución sectorial</div>
-      <p class="module-desc">Pesos GICS, equilibrio cíclicos/defensivos y sensibilidad neta a tipos de interés.</p>
+      <div class="module-title">Fondo por fondo</div>
+      <p class="module-desc">Qué es realmente cada pieza, cuánto cuesta y si cumple la función que el inversor le atribuye.</p>
     </div>
 
     <div class="module">
-      <div class="module-bloc">I · Estructura</div>
+      <div class="module-bloc">II · La cartera por dentro</div>
       <div class="module-num">Módulo 04</div>
-      <div class="module-title">Distribución por estilos</div>
-      <p class="module-desc">Style box ponderado y exposición a factores de prima de riesgo: value, size, momentum, quality, low-vol y dividend.</p>
+      <div class="module-title">Asignación de activos</div>
+      <p class="module-desc">Reparto real por tipo de activo, divisa y liquidez efectiva, frente a la caída que el inversor tolera.</p>
     </div>
 
     <div class="module">
-      <div class="module-bloc">II · Composición</div>
+      <div class="module-bloc">II · La cartera por dentro</div>
       <div class="module-num">Módulo 05</div>
-      <div class="module-title">Posiciones y solapamiento</div>
-      <p class="module-desc">Top 20 agregadas, peso conjunto de las diez mayores y detección de redundancias entre fondos.</p>
+      <div class="module-title">Rayos X</div>
+      <p class="module-desc">Geografía, sectores, principales posiciones agregadas y solapamientos entre fondos.</p>
     </div>
 
     <div class="module">
-      <div class="module-bloc">III · Rendimiento</div>
+      <div class="module-bloc">II · La cartera por dentro</div>
       <div class="module-num">Módulo 06</div>
-      <div class="module-title">Rentabilidad y rachas</div>
-      <p class="module-desc">CAGR, TWR/MWR, mejor y peor año, hit rate, asimetría y curtosis de la distribución de retornos.</p>
+      <div class="module-title">Estilos y factores</div>
+      <p class="module-desc">Mapa de valor, tamaño, momentum, calidad, baja volatilidad y dividendo: presentes, ausentes y contradicciones.</p>
     </div>
 
     <div class="module">
-      <div class="module-bloc">III · Rendimiento</div>
+      <div class="module-bloc">III · Comportamiento</div>
       <div class="module-num">Módulo 07</div>
-      <div class="module-title">Riesgo y drawdowns</div>
-      <p class="module-desc">Volatilidad, downside deviation, MDD, Pain &amp; Ulcer Index, VaR/CVaR, capture ratios.</p>
+      <div class="module-title">Correlaciones</div>
+      <p class="module-desc">Diversificación real, pares redundantes y correlación en los peores meses de la bolsa.</p>
     </div>
 
     <div class="module">
-      <div class="module-bloc">III · Rendimiento</div>
+      <div class="module-bloc">III · Comportamiento</div>
       <div class="module-num">Módulo 08</div>
-      <div class="module-title">Ratios de eficiencia</div>
-      <p class="module-desc">Sharpe, Sortino, Calmar, Treynor, Information Ratio y Omega — y cómo leer sus disonancias.</p>
+      <div class="module-title">Riesgo y estrés</div>
+      <p class="module-desc">Volatilidad, máxima caída, VaR y CVaR, contribución al riesgo frente al peso y pruebas de estrés.</p>
     </div>
 
     <div class="module">
-      <div class="module-bloc">IV · Interacción</div>
+      <div class="module-bloc">III · Comportamiento</div>
       <div class="module-num">Módulo 09</div>
-      <div class="module-title">Matriz de correlaciones</div>
-      <p class="module-desc">Correlación par a par, media de cartera y correlación condicional en estrés de mercado.</p>
+      <div class="module-title">Rentabilidad y eficiencia</div>
+      <p class="module-desc">Rentabilidad compuesta, Sharpe, Sortino, Calmar, M², ratio de información y tracking error.</p>
     </div>
 
     <div class="module">
-      <div class="module-bloc">V · Prospectiva</div>
+      <div class="module-bloc">IV · Futuro</div>
       <div class="module-num">Módulo 10</div>
       <div class="module-title">Cuatro climas económicos</div>
-      <p class="module-desc">Comportamiento esperado en Goldilocks, reflación, recesión deflacionaria y estanflación. Marco All-Weather de Dalio.</p>
+      <p class="module-desc">Goldilocks, reflación, estanflación y recesión, calibrados con el comportamiento real de cada fondo.</p>
+    </div>
+
+    <div class="module">
+      <div class="module-bloc">IV · Futuro</div>
+      <div class="module-num">Módulo 11</div>
+      <div class="module-title">Proyección de metas</div>
+      <p class="module-desc">Abanico de resultados posibles y probabilidad de alcanzar cada meta, con sus supuestos explicados.</p>
+    </div>
+
+    <div class="module">
+      <div class="module-bloc">V · Implementación</div>
+      <div class="module-num">Módulo 12</div>
+      <div class="module-title">Costes y rebalanceo</div>
+      <p class="module-desc">Coste en euros al año, clases, vehículos, fiscalidad de los traspasos y reglas de rebalanceo.</p>
     </div>
   </div>
 </section>
@@ -868,52 +883,52 @@
 <section id="workflow">
   <div class="section-head">
     <span class="section-eyebrow">Workflow</span>
-    <h2 class="section-title">De los <span class="it">factsheets</span> al X-Ray gráfico</h2>
+    <h2 class="section-title">Del inversor al <span class="it">informe final</span></h2>
     <p class="section-sub">
-      Ocho pasos secuenciales para ejecutar el análisis end-to-end. La guía incluye todos los prompts y plantillas necesarios.
+      Ocho pasos para ejecutar el análisis de principio a fin. La guía incluye todos los prompts, el código de referencia y una lista de control.
     </p>
   </div>
 
   <div class="workflow">
     <div class="step">
       <div class="step-num">Paso 01</div>
-      <div class="step-title">Recopilación de inputs</div>
-      <p class="step-desc">Hoja de cálculo maestra con datos de cada fondo: ISIN, costes, métricas, composición.</p>
+      <div class="step-title">Preparar</div>
+      <p class="step-desc">Instrucciones maestras, hoja de datos de cada fondo y documentación oficial.</p>
     </div>
     <div class="step">
       <div class="step-num">Paso 02</div>
-      <div class="step-title">Análisis estructural</div>
-      <p class="step-desc">Módulos 1 a 5: asset allocation, regiones, sectores, estilos y solapamiento.</p>
+      <div class="step-title">Conocer al inversor</div>
+      <p class="step-desc">Módulos 1 y 2: perfil, metas, rentabilidad requerida y patrimonio completo.</p>
     </div>
     <div class="step">
       <div class="step-num">Paso 03</div>
-      <div class="step-title">Análisis de rendimiento</div>
-      <p class="step-desc">Módulos 6, 7 y 8: rentabilidad, riesgo y ratios de eficiencia.</p>
+      <div class="step-title">Abrir la cartera</div>
+      <p class="step-desc">Módulos 3 a 6: verificar cada fondo y después agregar reparto, rayos X y factores.</p>
     </div>
     <div class="step">
       <div class="step-num">Paso 04</div>
-      <div class="step-title">Interacción interna</div>
-      <p class="step-desc">Módulo 9: matriz de correlaciones y diversificación efectiva.</p>
+      <div class="step-title">Medir el comportamiento</div>
+      <p class="step-desc">Módulos 7 a 9: correlaciones, riesgo, estrés y eficiencia, calculados con código.</p>
     </div>
     <div class="step">
       <div class="step-num">Paso 05</div>
-      <div class="step-title">Prospectiva macro</div>
-      <p class="step-desc">Módulo 10: comportamiento en los cuatro climas económicos.</p>
+      <div class="step-title">Mirar al futuro</div>
+      <p class="step-desc">Módulos 10 y 11: cuatro climas y probabilidad de alcanzar cada meta.</p>
     </div>
     <div class="step">
       <div class="step-num">Paso 06</div>
-      <div class="step-title">Síntesis ejecutiva</div>
-      <p class="step-desc">Diagnóstico, fortalezas y debilidades. Una página, tono de informe institucional.</p>
+      <div class="step-title">Implementación</div>
+      <p class="step-desc">Módulo 12: costes en euros, vehículos, fiscalidad y rebalanceo.</p>
     </div>
     <div class="step">
       <div class="step-num">Paso 07</div>
-      <div class="step-title">X-Ray gráfico</div>
-      <p class="step-desc">Documento HTML autocontenido con tarjetas, tablas y semáforos.</p>
+      <div class="step-title">Síntesis e informe</div>
+      <p class="step-desc">Fortalezas, debilidades, filtro de relevancia, preguntas de estudio e informe final.</p>
     </div>
     <div class="step">
       <div class="step-num">Paso 08</div>
-      <div class="step-title">Verificación profesional</div>
-      <p class="step-desc">Llevar el informe a un asesor financiero acreditado para validar las decisiones.</p>
+      <div class="step-title">Contraste profesional</div>
+      <p class="step-desc">Lista de control y revisión con un asesor acreditado antes de decidir.</p>
     </div>
   </div>
 </section>
@@ -931,7 +946,7 @@
     <span class="section-eyebrow">Descarga gratuita</span>
     <h2 class="section-title" style="margin-bottom: 16px;">La guía completa, en <span class="it">PDF</span></h2>
     <p class="section-sub" style="margin-bottom: 36px;">
-      Edición 2026 · Volumen I · Distribución libre con atribución no comercial.
+      Edición 2026 · Distribución libre con atribución no comercial.
     </p>
 
     <a href="./Guia-Analisis-Carteras-IA-Moclano.pdf" class="btn primary" download>
@@ -940,9 +955,9 @@
     </a>
 
     <div class="file-meta">
-      <span>34 páginas</span>
+      <span>38 páginas</span>
       <span>A4</span>
-      <span>≈ 600 KB</span>
+      <span>≈ 1,3 MB</span>
       <span>CC BY-NC-ND 4.0</span>
     </div>
   </div>
@@ -992,7 +1007,7 @@
 <!-- ═══════════ FOOTER ═══════════ -->
 <footer>
   <div class="footer-brand">El rincón de Moclano</div>
-  <div>Inversión con sentido común · Volumen I · 2026</div>
+  <div>Inversión con sentido común · Edición 2026</div>
   <p class="legal">
     © 2026 El rincón de Moclano. Distribuido bajo licencia
     <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>.
